@@ -1,5 +1,9 @@
-## Hi there 👋
-
+## Hi there 👋 I'm PREM.
+It took me a year to establish a strong foundation in Data Analytics, combining a diverse
+academic background with practical experience in data reporting, cleaning, and visualisation. I am
+currently enrolled in the Data Analytics Bootcamp at Le Wagon, where I am refining my technical
+proficiency in SQL, Power BI, and Python. I excel at transforming complex datasets into actionable
+insights that enhance performance and inform strategic decision-making.
 <!--
 **PremMall/PremMall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
