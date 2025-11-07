@@ -1,20 +1,11 @@
 ## Hi there 👋 I'm PREM.
-It took me a year to establish a strong foundation in Data Analytics, combining a diverse
-academic background with practical experience in data reporting, cleaning, and visualisation. I am
-currently enrolled in the Data Analytics Bootcamp at Le Wagon, where I am refining my technical
-proficiency in SQL, Power BI, and Python. I excel at transforming complex datasets into actionable
-insights that enhance performance and inform strategic decision-making.
-<!--
-**PremMall/PremMall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+-- ⚡ Fun fact: At 50, I’m proving that age is no barrier to change — I once powered my career with fuel, but now I’m fuelling it with data.
+- 🔭 I’m currently working on final project for bootcamp
+- 🌱 I’m currently enrolled in the Data Analytics Bootcamp at Le Wagon
+- 🤔 I’m looking for help with career switch 
+- 💬 Ask me about anything
+- 📫 How to reach me: cbmalla2015@gmail.com
+- 😄 Pronouns: He/Him
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
